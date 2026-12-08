@@ -1,0 +1,12 @@
+0 verbose cli /home/ammonkenlankipngeno/.nvm/versions/node/v26.14.0/bin/node /home/ammonkenlankipngeno/.nvm/versions/node/v26.14.0/bin/npm
+1 info using npm@11.21.3
+2 info using node@v26.14.0
+3 silly config load:file:/home/ammonkenlankipngeno/.nvm/versions/node/v26.14.0/lib/node_modules/npm/npmrc
+4 silly config load:file:/home/ammonkenlankipngeno/nexskills/.npmrc
+5 silly config load:file:/home/ammonkenlankipngeno/.npmrc
+6 silly config load:file:/home/ammonkenlankipngeno/.nvm/versions/node/v26.14.0/etc/npmrc
+7 verbose title npm run dev
+8 verbose argv "run" "dev"
+9 verbose logfile logs-max:10 dir:/home/ammonkenlankipngeno/.npm/_logs/2026-12-08T12_51_32_813Z-
+10 verbose logfile /home/ammonkenlankipngeno/.npm/_logs/2026-12-08T12_51_32_813Z-debug-0.log
+11 silly logfile done cleaning log files

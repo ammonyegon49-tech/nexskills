@@ -1,0 +1,14 @@
+10
+
+https://forums.kali.org/
+https://forums.kali.org/service-worker.js
+true
+{48590893-8e20-450f-b4c5-364ab0fd8e3b}
+0
+1794728522669207
+1794728522672970
+1794728522517260
+0
+true
+0
+#

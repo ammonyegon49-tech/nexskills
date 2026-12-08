@@ -1,0 +1,5 @@
+[user]
+	name = Ammon
+	email = ammon@nextrade.local
+[credential]
+	helper = store
