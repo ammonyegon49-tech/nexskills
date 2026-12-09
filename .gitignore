@@ -2,3 +2,8 @@ node_modules/
 .next/
 .env*
 !nexskills/
+
+# Keep home-directory files out of the repository.
+/.*
+!/.gitignore
+!/.github/
