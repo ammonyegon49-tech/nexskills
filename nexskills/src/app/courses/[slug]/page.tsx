@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { CheckCircle2, PlayCircle, Lock, Clock, Award, BarChart } from 'lucide-react';
+import { CheckCircle2, PlayCircle, Lock, Clock, BarChart } from 'lucide-react';
 import Navbar from '@/components/Navbar';
 import { courses } from '@/data/mockCourses';
 
@@ -25,24 +25,17 @@ export default async function CourseDetailPage({ params }: { params: Promise<{ s
             <div className="flex flex-wrap gap-5 text-sm text-slate-300">
               <span className="flex items-center gap-1.5"><BarChart className="w-4 h-4 text-indigo-400" /> {course.level}</span>
               <span className="flex items-center gap-1.5"><Clock className="w-4 h-4 text-indigo-400" /> {course.duration}</span>
-              <span className="flex items-center gap-1.5"><Award className="w-4 h-4 text-indigo-400" /> Certificate Included</span>
             </div>
           </div>
 
           <div className="bg-white text-slate-900 p-6 rounded-xl shadow-lg">
             <div className="text-3xl font-extrabold mb-1">KES {course.priceKES.toLocaleString()}</div>
-            <p className="text-xs text-slate-500 mb-6">One-time payment • Full lifetime access</p>
+            <p className="text-xs text-amber-800 mb-6">Listed price only. Secure checkout and enrollment are temporarily unavailable.</p>
             <Link
               href={`/enroll/${course.slug}`}
-              className="block w-full text-center bg-indigo-600 text-white font-semibold py-3 rounded-lg hover:bg-indigo-700 transition mb-3"
+              className="block w-full text-center bg-slate-200 text-slate-700 font-semibold py-3 rounded-lg hover:bg-slate-300 transition"
             >
-              Enroll Now
-            </Link>
-            <Link
-              href={`/learn/${course.slug}`}
-              className="block w-full text-center border border-slate-300 text-slate-700 text-xs font-semibold py-2 rounded-lg hover:bg-slate-50 transition"
-            >
-              Preview Classroom
+              View enrollment status
             </Link>
           </div>
         </div>
@@ -79,12 +72,9 @@ export default async function CourseDetailPage({ params }: { params: Promise<{ s
                     </div>
                   </div>
                   {lesson.isFreePreview && (
-                    <Link
-                      href={`/learn/${course.slug}`}
-                      className="text-xs font-semibold text-indigo-600 bg-indigo-50 px-2.5 py-1 rounded"
-                    >
-                      Free Preview
-                    </Link>
+                    <span className="text-xs font-medium text-amber-800 bg-amber-50 px-2.5 py-1 rounded">
+                      Preview temporarily unavailable
+                    </span>
                   )}
                 </div>
               ))}
