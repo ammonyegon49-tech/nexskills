@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Clock, BarChart, ArrowRight, CheckCircle } from 'lucide-react';
+import { Clock, BarChart, ArrowRight } from 'lucide-react';
 import Navbar from '@/components/Navbar';
 import { courses } from '@/data/mockCourses';
 
@@ -11,13 +11,13 @@ export default function HomePage() {
       <header className="bg-white border-b border-slate-200">
         <div className="max-w-6xl mx-auto px-4 py-20 text-center">
           <span className="inline-block bg-indigo-50 text-indigo-700 text-xs font-semibold px-3 py-1 rounded-full mb-4">
-            Practical, Self-Paced Short Courses
+            Explore Short Courses
           </span>
           <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight text-slate-900 mb-6">
-            Master Job-Ready Skills in <span className="text-indigo-600">Hours, Not Years.</span>
+            Explore <span className="text-indigo-600">NexSkills Courses.</span>
           </h1>
           <p className="text-lg text-slate-600 max-w-2xl mx-auto mb-8">
-            Bite-sized, hands-on video courses taught by industry practitioners. Learn at your own pace and earn verified certificates.
+            Browse the course catalog and syllabuses. Registration, checkout, and course access are temporarily unavailable.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link
@@ -26,11 +26,6 @@ export default function HomePage() {
             >
               Browse Short Courses <ArrowRight className="w-4 h-4" />
             </Link>
-          </div>
-          <div className="mt-10 flex flex-wrap justify-center gap-6 text-sm text-slate-500">
-            <span className="flex items-center gap-1.5"><CheckCircle className="w-4 h-4 text-emerald-500" /> Lifetime Access</span>
-            <span className="flex items-center gap-1.5"><CheckCircle className="w-4 h-4 text-emerald-500" /> Mobile Friendly</span>
-            <span className="flex items-center gap-1.5"><CheckCircle className="w-4 h-4 text-emerald-500" /> Completion Certificate</span>
           </div>
         </div>
       </header>
